@@ -1,4 +1,4 @@
-FROM golang:1.15-alpine AS builder
+FROM golang:1.27-alpine AS builder
 RUN mkdir -p /go/src/app
 WORKDIR /go/src/app
 COPY . /go/src/app/
